@@ -29,6 +29,13 @@ Official Android releases of the citizen app of **مؤسسة التسيير وا
 
 Requires Android 7.0 or later. Install steps are also on [urbagestsetif.com/app](https://www.urbagestsetif.com/app).
 
+## Versions
+
+| Version | Date | Changes |
+|---|---|---|
+| [1.1.0](https://github.com/Dzair-io/urbagest-mobile-release/releases/tag/1.1.0) | 2026-12-30 | News feed (announcements, activities, events, videos). Complaint types update without an app update. |
+| [1.0.0](https://github.com/Dzair-io/urbagest-mobile-release/releases/tag/1.0.0) | 2026-10-19 | First release. |
+
 ## Check your download
 
 Each release asset shows its SHA-256 on the Releases page. Compare it with your file:

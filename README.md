@@ -33,6 +33,7 @@ Requires Android 7.0 or later. Install steps are also on [urbagestsetif.com/app]
 
 | Version | Date | Changes |
 |---|---|---|
+| [1.1.2](https://github.com/Dzair-io/urbagest-mobile-release/releases/tag/1.1.2) | 2026-12-31 | Says how long to wait when the complaint limit is reached. |
 | [1.1.1](https://github.com/Dzair-io/urbagest-mobile-release/releases/tag/1.1.1) | 2026-12-31 | Maps now use OpenStreetMap, in light and dark themes. News button is easier to find on the home screen. |
 | [1.1.0](https://github.com/Dzair-io/urbagest-mobile-release/releases/tag/1.1.0) | 2026-12-30 | News feed (announcements, activities, events, videos). Complaint types update without an app update. |
 | [1.0.0](https://github.com/Dzair-io/urbagest-mobile-release/releases/tag/1.0.0) | 2026-10-19 | First release. |
